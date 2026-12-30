@@ -1,4 +1,4 @@
-# clone-tabnews-ia
+\\\\# clone-tabnews-ia
 
 Este projeto do [curso.dev](https://curso.dev) tem como objetivo implementar uma versão do [TabNews](https://tabnews.com.br), uma comunidade em que pessoas possam publicar conteúdo sobre tecnologia e participar de discussões.
 
